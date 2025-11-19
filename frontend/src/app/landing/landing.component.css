@@ -1,0 +1,210 @@
+.hero-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.comic-burst {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    animation: popIn 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.title {
+    font-family: var(--font-comic);
+    font-size: 6rem;
+    line-height: 0.9;
+    color: var(--cc-yellow);
+    text-shadow: 4px 4px 0 var(--cc-red), 8px 8px 0 var(--cc-black);
+    transform: rotate(-2deg);
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+.city {
+    color: var(--cc-white);
+    font-size: 4rem;
+    display: block;
+    text-shadow: 3px 3px 0 var(--cc-black);
+}
+
+.year-badge {
+    display: inline-block;
+    background-color: var(--cc-red);
+    color: var(--cc-white);
+    font-family: var(--font-comic);
+    font-size: 2.5rem;
+    padding: 5px 20px;
+    border: 3px solid var(--cc-black);
+    box-shadow: 5px 5px 0 var(--cc-black);
+    transform: rotate(3deg);
+    margin-top: -20px;
+    position: relative;
+    z-index: 3;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    letter-spacing: 4px;
+    margin-top: 2rem;
+    text-transform: uppercase;
+    background: var(--cc-black);
+    display: inline-block;
+    padding: 5px 10px;
+}
+
+.cta-button {
+    margin-top: 3rem;
+    background-color: var(--cc-yellow);
+    color: var(--cc-black);
+    font-family: var(--font-comic);
+    font-size: 2rem;
+    padding: 15px 40px;
+    border: 4px solid var(--cc-black);
+    cursor: pointer;
+    box-shadow: 8px 8px 0 var(--cc-black);
+    transition: transform 0.1s, box-shadow 0.1s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.cta-button:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 10px 10px 0 var(--cc-black);
+}
+
+.cta-button:active {
+    transform: translate(4px, 4px);
+    box-shadow: 0 0 0 var(--cc-black);
+}
+
+@keyframes popIn {
+    0% {
+        transform: scale(0) rotate(-10deg);
+        opacity: 0;
+    }
+
+    100% {
+        transform: scale(1) rotate(0deg);
+        opacity: 1;
+    }
+}
+
+/* Itinerary Section */
+.itinerary-section {
+    padding: 4rem 2rem;
+    background-color: var(--cc-white);
+    position: relative;
+    z-index: 1;
+    border-top: 5px solid var(--cc-black);
+}
+
+.section-title {
+    font-family: var(--font-comic);
+    font-size: 4rem;
+    text-align: center;
+    color: var(--cc-black);
+    text-shadow: 3px 3px 0 var(--cc-red);
+    margin-bottom: 3rem;
+    transform: rotate(-1deg);
+}
+
+.itinerary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.day-card {
+    background: var(--cc-white);
+    border: 3px solid var(--cc-black);
+    box-shadow: 8px 8px 0 var(--cc-black);
+    padding: 2rem;
+    position: relative;
+    transition: transform 0.2s;
+}
+
+.day-card:hover {
+    transform: translateY(-5px);
+}
+
+.date-badge {
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-2deg);
+    background: var(--cc-yellow);
+    color: var(--cc-black);
+    font-family: var(--font-comic);
+    font-size: 1.8rem;
+    padding: 5px 15px;
+    border: 3px solid var(--cc-black);
+}
+
+.events-list {
+    margin-top: 1rem;
+}
+
+.event-item {
+    margin-bottom: 1.5rem;
+    border-bottom: 2px dashed #ccc;
+    padding-bottom: 1rem;
+}
+
+.event-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.event-time {
+    font-weight: bold;
+    color: var(--cc-red);
+    font-size: 0.9rem;
+    display: block;
+    margin-bottom: 0.2rem;
+}
+
+.event-title {
+    font-family: var(--font-comic);
+    font-size: 1.4rem;
+    margin: 0 0 0.5rem 0;
+    line-height: 1.1;
+}
+
+.event-desc {
+    font-size: 0.95rem;
+    color: #555;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* Location Section */
+.location-section {
+    padding: 4rem 2rem;
+    background-color: var(--cc-black);
+    border-top: 5px solid var(--cc-yellow);
+    color: var(--cc-white);
+    text-align: center;
+}
+
+.location-section .section-title {
+    color: var(--cc-yellow);
+    text-shadow: 3px 3px 0 var(--cc-red);
+}
+
+.map-container {
+    max-width: 1000px;
+    margin: 0 auto 3rem auto;
+    border: 4px solid var(--cc-white);
+    box-shadow: 10px 10px 0 var(--cc-red);
+}
+
+.location-actions {
+    margin-top: 2rem;
+}

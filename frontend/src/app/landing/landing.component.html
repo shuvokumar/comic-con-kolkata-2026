@@ -1,0 +1,49 @@
+<div class="hero-container">
+    <div class="comic-burst">
+        <div class="content">
+            <h1 class="title">COMIC CON<br><span class="city">KOLKATA</span></h1>
+            <div class="year-badge">2026</div>
+            <p class="subtitle">THE ULTIMATE POP CULTURE EXPERIENCE</p>
+            <a href="#itinerary" class="cta-button" style="text-decoration: none; display: inline-block;">GET
+                TICKETS</a>
+        </div>
+    </div>
+
+    <div class="characters-overlay">
+        <!-- Placeholder for character silhouettes or images -->
+    </div>
+</div>
+
+<section class="itinerary-section" id="itinerary">
+    <h2 class="section-title">EPIC SCHEDULE</h2>
+    <div class="itinerary-grid">
+        @for (day of itinerary; track day.date) {
+        <div class="day-card">
+            <div class="date-badge">{{ day.date }}</div>
+            <div class="events-list">
+                @for (event of day.events; track event.time) {
+                <div class="event-item">
+                    <span class="event-time">{{ event.time }}</span>
+                    <h3 class="event-title">{{ event.title }}</h3>
+                    <p class="event-desc">{{ event.desc }}</p>
+                </div>
+                }
+            </div>
+        </div>
+        }
+    </div>
+</section>
+
+<section class="location-section" id="location">
+    <h2 class="section-title">THE BATTLEGROUND</h2>
+    <div class="map-container">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3684.710404419791!2d88.39118531495924!3d22.55251398519286!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0276791ad44447%3A0x12057c00c927773e!2sBiswa%20Bangla%20Mela%20Prangan!5e0!3m2!1sen!2sin!4v1676961234567!5m2!1sen!2sin"
+            width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+    <div class="location-actions">
+        <a href="https://goo.gl/maps/BiswaBanglaMelaPrangan" target="_blank" class="cta-button">GET DIRECTIONS</a>
+    </div>
+</section>

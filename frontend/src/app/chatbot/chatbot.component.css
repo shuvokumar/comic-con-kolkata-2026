@@ -1,0 +1,124 @@
+.chatbot-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+    font-family: var(--font-body);
+}
+
+.chat-toggle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: var(--cc-red);
+    color: var(--cc-white);
+    border: 3px solid var(--cc-black);
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 4px 4px 0 var(--cc-black);
+    transition: transform 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.chat-toggle:hover {
+    transform: scale(1.1);
+}
+
+.chat-window {
+    position: absolute;
+    bottom: 80px;
+    right: 0;
+    width: 300px;
+    height: 400px;
+    background-color: var(--cc-white);
+    border: 3px solid var(--cc-black);
+    box-shadow: 8px 8px 0 var(--cc-black);
+    display: flex;
+    flex-direction: column;
+    animation: slideUp 0.3s ease-out;
+}
+
+.chat-header {
+    background-color: var(--cc-yellow);
+    padding: 10px;
+    border-bottom: 3px solid var(--cc-black);
+    text-align: center;
+}
+
+.chat-header h3 {
+    margin: 0;
+    font-family: var(--font-comic);
+    letter-spacing: 1px;
+    color: var(--cc-black);
+}
+
+.chat-messages {
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.message {
+    max-width: 80%;
+    padding: 8px 12px;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    position: relative;
+}
+
+.message:not(.user) {
+    background-color: #eee;
+    align-self: flex-start;
+    border: 2px solid var(--cc-black);
+    border-bottom-left-radius: 0;
+}
+
+.message.user {
+    background-color: var(--cc-red);
+    color: var(--cc-white);
+    align-self: flex-end;
+    border: 2px solid var(--cc-black);
+    border-bottom-right-radius: 0;
+}
+
+.chat-input {
+    padding: 10px;
+    border-top: 3px solid var(--cc-black);
+    display: flex;
+    gap: 5px;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 8px;
+    border: 2px solid var(--cc-black);
+    font-family: var(--font-body);
+}
+
+.chat-input button {
+    background-color: var(--cc-black);
+    color: var(--cc-yellow);
+    border: none;
+    padding: 5px 10px;
+    font-family: var(--font-comic);
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

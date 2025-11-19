@@ -1,0 +1,21 @@
+<div class="chatbot-container" [class.open]="isOpen">
+    <button class="chat-toggle" (click)="toggleChat()">
+        <span *ngIf="!isOpen">💬</span>
+        <span *ngIf="isOpen">✖</span>
+    </button>
+
+    <div class="chat-window" *ngIf="isOpen">
+        <div class="chat-header">
+            <h3>COMIC BOT</h3>
+        </div>
+        <div class="chat-messages">
+            <div *ngFor="let msg of messages" class="message" [class.user]="msg.isUser">
+                {{ msg.text }}
+            </div>
+        </div>
+        <div class="chat-input">
+            <input [(ngModel)]="userMessage" (keyup.enter)="sendMessage()" placeholder="Ask a question...">
+            <button (click)="sendMessage()">SEND</button>
+        </div>
+    </div>
+</div>
